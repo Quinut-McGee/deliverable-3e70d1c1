@@ -1,0 +1,15 @@
+{
+  "name": "near-social-graph-explorer",
+  "description": "MCP Server for exploring NEAR's social graph with Claude",
+  "version": "1.0.0",
+  "tools": [
+    "getFollowing",
+    "getFollowers",
+    "getUserProfile",
+    "getPosts",
+    "searchPosts",
+    "getPostComments",
+    "getUserActivity"
+  ],
+  "entryPoint": "dist/index.js"
+}
